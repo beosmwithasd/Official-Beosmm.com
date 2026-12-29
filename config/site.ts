@@ -8,8 +8,8 @@ export const siteConfig = {
     role: "Founder & Digital Growth Strategist",
     bio: "Ashad is the founder of BeOSMM, focusing on performance marketing, technical SEO, applied AI workflows, and conversion-driven web architecture.",
     image: "/images/ashad-profile.jpg",
-    linkedin: "https://www.linkedin.com/in/ashadk",
-    github: "https://github.com/heyashad",
+    linkedin: "https://www.linkedin.com/in/beosmwithasd/",
+    github: "https://github.com/beosmwithasd",
   },
   industry: "Digital Marketing, AI, Technology and Digital Growth",
   description:
@@ -29,13 +29,13 @@ export const siteConfig = {
   socials: {
     linkedin:
       process.env.NEXT_PUBLIC_LINKEDIN_URL ||
-      "https://www.linkedin.com/company/beosmm",
-    x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/beosmm",
+      "https://www.linkedin.com/in/beosmwithasd/",
+    x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/beosmwithasd",
     instagram:
-      process.env.NEXT_PUBLIC_INSTAGRAM_URL || "https://www.instagram.com/beosmm",
+      process.env.NEXT_PUBLIC_INSTAGRAM_URL || "https://www.instagram.com/beosmm/",
     youtube:
       process.env.NEXT_PUBLIC_YOUTUBE_URL || "https://www.youtube.com/@beosmm",
-    github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/heyashad",
+    github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/beosmwithasd",
   },
   analytics: {
     gaId: process.env.NEXT_PUBLIC_GA_ID || "",

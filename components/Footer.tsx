@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, MessageCircle, Rss } from "lucide-react";
+import { Mail, MessageCircle } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { footerNavigation } from "@/config/navigation";
 import {
@@ -89,19 +89,13 @@ export default function Footer() {
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  title={label}
                   aria-label={`BeOSMM on ${label}`}
                   className="p-2.5 rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-[#13151E] text-slate-600 dark:text-slate-400 hover:text-[#E50914] dark:hover:text-white hover:border-[#E50914]/50 transition-colors"
                 >
                   <Icon className="h-4 w-4" />
                 </a>
               ))}
-              <Link
-                href="/feed.xml"
-                aria-label="BeOSMM RSS Feed"
-                className="p-2.5 rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-[#13151E] text-slate-600 dark:text-slate-400 hover:text-[#E50914] dark:hover:text-white hover:border-[#E50914]/50 transition-colors"
-              >
-                <Rss className="h-4 w-4" />
-              </Link>
             </div>
           </div>
 
