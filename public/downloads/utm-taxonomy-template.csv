@@ -1,0 +1,6 @@
+Channel,Base URL,utm_source,utm_medium,utm_campaign,utm_content,Full Tagged Example
+Google Search,https://beosmm.com/services/google-ads,google,cpc,search-google-ads-core,rsa-variant-a,https://beosmm.com/services/google-ads?utm_source=google&utm_medium=cpc&utm_campaign=search-google-ads-core&utm_content=rsa-variant-a
+Meta Ads,https://beosmm.com/services/meta-ads,meta,paid-social,meta-retargeting-services,carousel-offer,https://beosmm.com/services/meta-ads?utm_source=meta&utm_medium=paid-social&utm_campaign=meta-retargeting-services&utm_content=carousel-offer
+LinkedIn Ads,https://beosmm.com/services/linkedin-ads,linkedin,paid-social,b2b-lead-gen-q1,thought-leader-1,https://beosmm.com/services/linkedin-ads?utm_source=linkedin&utm_medium=paid-social&utm_campaign=b2b-lead-gen-q1&utm_content=thought-leader-1
+Newsletter,https://beosmm.com/insights,newsletter,email,weekly-growth-brief,featured-story,https://beosmm.com/insights?utm_source=newsletter&utm_medium=email&utm_campaign=weekly-growth-brief&utm_content=featured-story
+Resource CTA,https://beosmm.com/contact,beosmm-resources,referral,checklist-download,footer-cta,https://beosmm.com/contact?utm_source=beosmm-resources&utm_medium=referral&utm_campaign=checklist-download&utm_content=footer-cta

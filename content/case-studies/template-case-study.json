@@ -1,0 +1,37 @@
+{
+  "slug": "example-verified-case-study",
+  "title": "Verified Case Study Template",
+  "client": "Confidential Client (Draft)",
+  "category": "Performance Marketing",
+  "servicesProvided": ["Google Ads", "SEO"],
+  "timeline": "Pending Publication",
+  "summary": "Template structure for future verified case studies. Keep status as draft until verified data and client permission are ready.",
+  "status": "draft",
+  "metrics": [],
+  "challenge": {
+    "headline": "Business Challenge",
+    "description": "Document verified baseline constraints here.",
+    "bulletPoints": []
+  },
+  "strategy": {
+    "headline": "Marketing Strategy",
+    "description": "Document strategic architecture here.",
+    "bulletPoints": []
+  },
+  "execution": {
+    "headline": "Execution",
+    "description": "Document implementation steps here.",
+    "bulletPoints": []
+  },
+  "campaignPerformance": {
+    "headline": "Campaign Performance",
+    "description": "Document observed campaign performance trends here.",
+    "bulletPoints": []
+  },
+  "measurableResults": {
+    "headline": "Measurable Results",
+    "description": "Document verified outcomes here.",
+    "bulletPoints": []
+  },
+  "keyLearnings": []
+}

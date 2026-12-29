@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --surface: #f8f9fc;
+    --foreground: #0f172a;
+    --muted: #475569;
+    --border: rgba(15, 23, 42, 0.09);
+    --accent: #e50914;
+    --accent-bright: #ff3030;
+    --accent-deep: #8b0000;
+  }
+
+  .dark {
+    --background: #090a0f;
+    --surface: #13151e;
+    --foreground: #f8fafc;
+    --muted: #94a3b8;
+    --border: rgba(255, 255, 255, 0.1);
+    --accent: #e50914;
+    --accent-bright: #ff3030;
+    --accent-deep: #8b0000;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-poppins), system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-poppins), system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-poppins), system-ui, -apple-system, sans-serif;
+    font-weight: 700;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: #272936;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e50914;
+  }
+
+  ::selection {
+    background-color: rgba(229, 9, 20, 0.22);
+    color: inherit;
+  }
+}
+
+@layer utilities {
+  .text-gradient-brand {
+    background: linear-gradient(135deg, #e50914 0%, #ff3b30 52%, #f97316 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-crimson {
+    background: linear-gradient(135deg, #e50914 0%, #ff3030 60%, #8b0000 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .bg-grid-pattern {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .bg-grid-pattern-light {
+    background-image:
+      linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .btn-brand {
+    @apply relative inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-bold text-white transition-all duration-300 overflow-hidden;
+    background: linear-gradient(135deg, #e50914 0%, #ff3838 58%, #f97316 100%);
+    background-size: 180% 180%;
+    box-shadow: 0 12px 28px -10px rgba(229, 9, 20, 0.55);
+  }
+
+  .btn-brand:hover {
+    background-position: 100% 50%;
+    transform: translateY(-1px);
+    box-shadow: 0 16px 36px -8px rgba(229, 9, 20, 0.65);
+  }
+
+  .card-surface {
+    @apply bg-white dark:bg-[#13151E] border border-slate-200/80 dark:border-white/10 transition-all duration-300;
+  }
+
+  .card-surface:hover {
+    @apply border-[#E50914]/40 dark:border-[#FF3030]/40;
+  }
+}
